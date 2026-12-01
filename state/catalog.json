@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "d925242e242c28a568a8a447f9669f079dade29e",
+  "revision": "935b4051b79b677ddb546ffe8ddf3f04aace25c0",
   "families": {
     "ambiq": {
       "series": [
@@ -933,6 +933,17 @@
       ],
       "source_files": [
         "soc/gd/gd32/soc.yml"
+      ]
+    },
+    "hisilicon": {
+      "series": [
+        "hi3861"
+      ],
+      "socs": [
+        "hi3861"
+      ],
+      "source_files": [
+        "soc/hisilicon/soc.yml"
       ]
     },
     "infineon_xmc": {

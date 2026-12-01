@@ -1,7 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T12:29:02.303399Z",
+  "generated_at": "2026-12-01T00:58:57.103648Z",
   "items": [
+    {
+      "id": "zephyr-soc-family:hisilicon:935b4051b79b677ddb546ffe8ddf3f04aace25c0",
+      "title": "New Zephyr SoC family: hisilicon",
+      "link": "https://github.com/zephyrproject-rtos/zephyr/commit/935b4051b79b677ddb546ffe8ddf3f04aace25c0",
+      "published": "2026-11-30T22:56:39Z",
+      "summary": "Zephyr added the hisilicon SoC family. Vendor: hisilicon. Series: hi3861. SoCs: hi3861. Introducing commit: soc: hisilicon: hi3861: add SoC support.",
+      "family": "hisilicon",
+      "vendor": "hisilicon",
+      "series": [
+        "hi3861"
+      ],
+      "socs": [
+        "hi3861"
+      ],
+      "source_files": [
+        "soc/hisilicon/soc.yml"
+      ],
+      "commit": "935b4051b79b677ddb546ffe8ddf3f04aace25c0",
+      "commit_subject": "soc: hisilicon: hi3861: add SoC support"
+    },
     {
       "id": "zephyr-soc-family:corstone1000:09f2bddf7f8f4d106f6d1eae6caff3d3efc85da9",
       "title": "New Zephyr SoC family: corstone1000",
