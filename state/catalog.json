@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "cbc2cf1eaf798c75e77b0d0906dafdcb8522cddf",
+  "revision": "ad13d9389d4c6f9ec904aa1442e9e5775a360675",
   "families": {
     "ambiq": {
       "series": [
@@ -3007,6 +3007,9 @@
         "stm32mp215fxx",
         "stm32mp255cxx",
         "stm32mp257fxx",
+        "stm32n645xx",
+        "stm32n647xx",
+        "stm32n655xx",
         "stm32n657xx",
         "stm32u031xx",
         "stm32u073xx",
