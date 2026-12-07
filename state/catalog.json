@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "ad13d9389d4c6f9ec904aa1442e9e5775a360675",
+  "revision": "922a901b1e401923a1b3c0239799b42531ea49c7",
   "families": {
     "ambiq": {
       "series": [
@@ -1187,11 +1187,22 @@
         "mcxa154",
         "mcxa155",
         "mcxa156",
+        "mcxa175",
+        "mcxa176",
+        "mcxa185",
+        "mcxa186",
+        "mcxa255",
+        "mcxa256",
+        "mcxa265",
         "mcxa266",
         "mcxa286",
         "mcxa287",
         "mcxa344",
+        "mcxa345",
         "mcxa346",
+        "mcxa355",
+        "mcxa356",
+        "mcxa365",
         "mcxa366",
         "mcxa456",
         "mcxa457",
