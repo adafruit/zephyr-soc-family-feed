@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "922a901b1e401923a1b3c0239799b42531ea49c7",
+  "revision": "0bdee80fb63377905d3e34326c597f80505dabe4",
   "families": {
     "ambiq": {
       "series": [
@@ -3027,6 +3027,7 @@
         "stm32u083xx",
         "stm32u375xx",
         "stm32u385xx",
+        "stm32u3b5xx",
         "stm32u3c5xx",
         "stm32u535xx",
         "stm32u545xx",
