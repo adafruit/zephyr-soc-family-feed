@@ -1,7 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T18:25:58.085106Z",
+  "generated_at": "2026-12-10T18:29:56.785595Z",
   "items": [
+    {
+      "id": "zephyr-soc-family:ti_am26x:71d37c5fed83c7c3a14ae708bde80f599ea1c6c6",
+      "title": "New Zephyr SoC family: ti_am26x",
+      "link": "https://github.com/zephyrproject-rtos/zephyr/commit/71d37c5fed83c7c3a14ae708bde80f599ea1c6c6",
+      "published": "2026-12-10T16:38:41Z",
+      "summary": "Zephyr added the ti_am26x SoC family. Vendor: ti. Series: am261x. SoCs: am2612. Introducing commit: soc: ti: am26x: add AM261x SoC support.",
+      "family": "ti_am26x",
+      "vendor": "ti",
+      "series": [
+        "am261x"
+      ],
+      "socs": [
+        "am2612"
+      ],
+      "source_files": [
+        "soc/ti/am26x/soc.yml"
+      ],
+      "commit": "71d37c5fed83c7c3a14ae708bde80f599ea1c6c6",
+      "commit_subject": "soc: ti: am26x: add AM261x SoC support"
+    },
     {
       "id": "zephyr-soc-family:hisilicon:935b4051b79b677ddb546ffe8ddf3f04aace25c0",
       "title": "New Zephyr SoC family: hisilicon",

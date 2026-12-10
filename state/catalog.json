@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "0bdee80fb63377905d3e34326c597f80505dabe4",
+  "revision": "71d37c5fed83c7c3a14ae708bde80f599ea1c6c6",
   "families": {
     "ambiq": {
       "series": [
@@ -3083,6 +3083,17 @@
       ],
       "source_files": [
         "soc/ti/am13/soc.yml"
+      ]
+    },
+    "ti_am26x": {
+      "series": [
+        "am261x"
+      ],
+      "socs": [
+        "am2612"
+      ],
+      "source_files": [
+        "soc/ti/am26x/soc.yml"
       ]
     },
     "ti_k3": {
