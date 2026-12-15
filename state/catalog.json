@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "71d37c5fed83c7c3a14ae708bde80f599ea1c6c6",
+  "revision": "e4f4552de7201cb87771fd2540ef7d91027e43ed",
   "families": {
     "ambiq": {
       "series": [
@@ -1863,11 +1863,15 @@
         "mimxrt1176",
         "mimxrt1181",
         "mimxrt1182",
+        "mimxrt1183",
+        "mimxrt1184",
         "mimxrt1185",
         "mimxrt1186",
         "mimxrt1187",
         "mimxrt1189",
         "mimxrt118c",
+        "mimxrt118d",
+        "mimxrt118e",
         "mimxrt2660",
         "mimxrt2661",
         "mimxrt2662",
