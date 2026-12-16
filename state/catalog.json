@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "3259afe6e2fd4e6ef5bab762098010f25a393fc0",
+  "revision": "b8469091040f3ec3e514197c71f3bdea9f2440be",
   "families": {
     "ambiq": {
       "series": [
