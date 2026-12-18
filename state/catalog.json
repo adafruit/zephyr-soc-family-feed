@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "b8469091040f3ec3e514197c71f3bdea9f2440be",
+  "revision": "a54d42f0200fb4435e6a345d61aa502068ce84ad",
   "families": {
     "ambiq": {
       "series": [
@@ -2989,6 +2989,8 @@
         "stm32l431xx",
         "stm32l432xx",
         "stm32l433xx",
+        "stm32l442xx",
+        "stm32l443xx",
         "stm32l451xx",
         "stm32l452xx",
         "stm32l462xx",
@@ -3001,8 +3003,11 @@
         "stm32l4p5xx",
         "stm32l4q5xx",
         "stm32l4r5xx",
+        "stm32l4r7xx",
         "stm32l4r9xx",
         "stm32l4s5xx",
+        "stm32l4s7xx",
+        "stm32l4s9xx",
         "stm32l552xx",
         "stm32l562xx",
         "stm32mp131axx",
