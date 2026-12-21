@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "a54d42f0200fb4435e6a345d61aa502068ce84ad",
+  "revision": "1c32706a75922283f25db13e38be04de886f8d5d",
   "families": {
     "ambiq": {
       "series": [
@@ -696,7 +696,7 @@
     "cat1c": {
       "series": [
         "cyt4bf",
-        "cyt4dn",
+        "cyt4xx",
         "xmc7200"
       ],
       "socs": [
@@ -1180,13 +1180,20 @@
         "mcxaxx7"
       ],
       "socs": [
+        "mcxa132",
+        "mcxa133",
+        "mcxa142",
+        "mcxa143",
         "mcxa144",
         "mcxa145",
         "mcxa146",
+        "mcxa152",
         "mcxa153",
         "mcxa154",
         "mcxa155",
         "mcxa156",
+        "mcxa173",
+        "mcxa174",
         "mcxa175",
         "mcxa176",
         "mcxa185",
@@ -1197,6 +1204,7 @@
         "mcxa266",
         "mcxa286",
         "mcxa287",
+        "mcxa343",
         "mcxa344",
         "mcxa345",
         "mcxa346",
@@ -2411,6 +2419,7 @@
       ],
       "socs": [
         "rk3399",
+        "rk3566",
         "rk3568",
         "rk3588",
         "rk3588s",
