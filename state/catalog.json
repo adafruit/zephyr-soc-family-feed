@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "710ee302e4b41dd2110c0e8c3a494c73ed60efbf",
+  "revision": "95161a3a0621b830395b85b84796a00921ad7b4d",
   "families": {
     "ambiq": {
       "series": [
@@ -1960,7 +1960,8 @@
         "psoc4100smax",
         "psoc4100tp",
         "psoc4hvms128k",
-        "psoc4hvms64k"
+        "psoc4hvms64k",
+        "psoc4hvpa144k"
       ],
       "socs": [
         "cy8c4025fni_t412",
@@ -2013,6 +2014,9 @@
         "cy8c4125lwe_hvs015",
         "cy8c4125lwe_hvs105",
         "cy8c4125lwe_hvs115",
+        "cy8c4126lce_hv403",
+        "cy8c4126lce_hv413",
+        "cy8c4126lce_hv423",
         "cy8c4126lce_hvs003",
         "cy8c4126lce_hvs013",
         "cy8c4126lce_hvs103",
@@ -2025,6 +2029,9 @@
         "cy8c4126lwe_hvs015",
         "cy8c4126lwe_hvs105",
         "cy8c4126lwe_hvs115",
+        "cy8c4127lce_hv403",
+        "cy8c4127lce_hv413",
+        "cy8c4127lce_hv423",
         "cy8c4127lce_hvs003",
         "cy8c4127lce_hvs013",
         "cy8c4127lce_hvs103",
@@ -2099,6 +2106,9 @@
         "cy8c4147azq_t455",
         "cy8c4147azq_t493",
         "cy8c4147azq_t495",
+        "cy8c4147lce_hv403",
+        "cy8c4147lce_hv413",
+        "cy8c4147lce_hv423",
         "cy8c4147lce_hvs003",
         "cy8c4147lce_hvs013",
         "cy8c4147lce_hvs023",
