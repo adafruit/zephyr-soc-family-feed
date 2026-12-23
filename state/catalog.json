@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "f8e566ab4904a62320f8a64cd0a1751a417fd2c3",
+  "revision": "e5369b6657c4ccb1f851fd16e35aa0aa2ef851b7",
   "families": {
     "ambiq": {
       "series": [
@@ -1280,10 +1280,30 @@
       "socs": [
         "mcxn235",
         "mcxn236",
+        "mcxn246",
+        "mcxn246t",
+        "mcxn247",
+        "mcxn247t",
+        "mcxn526",
+        "mcxn526t",
+        "mcxn527",
+        "mcxn527t",
+        "mcxn536",
+        "mcxn536t",
+        "mcxn537",
+        "mcxn537t",
         "mcxn546",
+        "mcxn546t",
         "mcxn547",
+        "mcxn547t",
+        "mcxn556s",
+        "mcxn556t",
+        "mcxn557s",
+        "mcxn557t",
         "mcxn946",
-        "mcxn947"
+        "mcxn946t",
+        "mcxn947",
+        "mcxn947t"
       ],
       "source_files": [
         "soc/nxp/mcx/soc.yml"
