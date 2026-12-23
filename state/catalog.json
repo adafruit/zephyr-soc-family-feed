@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "95161a3a0621b830395b85b84796a00921ad7b4d",
+  "revision": "f8e566ab4904a62320f8a64cd0a1751a417fd2c3",
   "families": {
     "ambiq": {
       "series": [
@@ -921,6 +921,7 @@
         "gd32f403",
         "gd32f4xx",
         "gd32f527",
+        "gd32h73x_75x",
         "gd32l23x",
         "gd32vf103"
       ],
@@ -936,6 +937,8 @@
         "gd32f450",
         "gd32f470",
         "gd32f527",
+        "gd32h759",
+        "gd32h75e",
         "gd32l233",
         "gd32vf103"
       ],
