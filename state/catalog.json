@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "e5369b6657c4ccb1f851fd16e35aa0aa2ef851b7",
+  "revision": "6258c5a455da46b3dcb04866bf63badac3c5fa74",
   "families": {
     "ambiq": {
       "series": [
@@ -2337,7 +2337,16 @@
         "r7fa8d1bhecbd",
         "r7fa8e1afdcfb",
         "r7fa8e1afdcfp",
+        "r7fa8m1afecam",
+        "r7fa8m1afecbd",
+        "r7fa8m1afecfb",
+        "r7fa8m1afecfc",
+        "r7fa8m1afecfp",
+        "r7fa8m1ahecam",
         "r7fa8m1ahecbd",
+        "r7fa8m1ahecfb",
+        "r7fa8m1ahecfc",
+        "r7fa8m1ahecfp",
         "r7fa8t1ahecbd",
         "r7ka8d2kflcac",
         "r7ka8m2jflcac",
