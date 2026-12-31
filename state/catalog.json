@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "6258c5a455da46b3dcb04866bf63badac3c5fa74",
+  "revision": "1b64c0b1838da7efb39bc307999e15444a197786",
   "families": {
     "ambiq": {
       "series": [
@@ -747,6 +747,7 @@
         "qingke-v2a",
         "qingke-v2c",
         "qingke-v3a",
+        "qingke-v4a",
         "qingke-v4b",
         "qingke-v4c",
         "qingke-v4f",
@@ -764,7 +765,8 @@
         "ch32v307",
         "ch32v317",
         "ch570",
-        "ch572"
+        "ch572",
+        "ch582m"
       ],
       "source_files": [
         "soc/wch/ch32v/soc.yml"
